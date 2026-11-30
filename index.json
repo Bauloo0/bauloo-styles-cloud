@@ -3,6 +3,438 @@
   "publishUrl": "https://bauloo-styles-cloud.bauloo-styles-cloud-worker.workers.dev",
   "styles": [
     {
+      "id": "hearts_faith_vanilla_kataxur_edited",
+      "category": "hearts",
+      "name": "Faith Vanilla kataxur edited",
+      "sha256": "77e3225a6351c680f78d4a8f1c35f5c9a1bdbf601afa6e33eecb68125e74fe6e",
+      "size": 18996,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_faith_vanilla_kataxur_edited.png"
+    },
+    {
+      "id": "hearts_dlvaunta_default_mashup_ii",
+      "category": "hearts",
+      "name": "dlvaunta default mashup II",
+      "sha256": "e1105c3dd980fe15c58d78f0961dcd99e116e49bfb5ec7656a37a83ea164d081",
+      "size": 2298,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_dlvaunta_default_mashup_ii.png"
+    },
+    {
+      "id": "hearts_blossom",
+      "category": "hearts",
+      "name": "Blossom",
+      "sha256": "22c84027ecb0690410ad9c775b608c8ba00d7ea8184937c0d07824050d07a67f",
+      "size": 22339,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_blossom.png"
+    },
+    {
+      "id": "hearts_dragneel",
+      "category": "hearts",
+      "name": "Dragneel",
+      "sha256": "21d6908180615e594f0e6d12a0e085830fe58025eb0117c5f89e8c81134ca717",
+      "size": 19401,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_dragneel.png"
+    },
+    {
+      "id": "hearts_kesu_default_mashup",
+      "category": "hearts",
+      "name": "Kesu Default Mashup",
+      "sha256": "ca986379b2983fd94e16b7506b348254e77ba80604b38014c924caafc081ab8f",
+      "size": 21430,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_kesu_default_mashup.png"
+    },
+    {
+      "id": "hearts_sunset_priv",
+      "category": "hearts",
+      "name": "Sunset Priv",
+      "sha256": "794691ed3dd2ca295762c1a7db280b42f61d6a8100b64a4219f1865e6d86265c",
+      "size": 19934,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_sunset_priv.png"
+    },
+    {
+      "id": "hearts_vaunta_blue",
+      "category": "hearts",
+      "name": "vaunta blue",
+      "sha256": "0afce51fb45e3465e086937cea61ee297d2eefae90557ba513bb9181e86dc326",
+      "size": 21001,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_vaunta_blue.png"
+    },
+    {
+      "id": "hearts_midnight_16x",
+      "category": "hearts",
+      "name": "midnight [16x]",
+      "sha256": "e7f65dd1b4584c53f9e6f2ec2d9b929193e1988e9bcf062f0ff057f93297c59b",
+      "size": 18839,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_midnight_16x.png"
+    },
+    {
+      "id": "hearts_bombies_lavender_private",
+      "category": "hearts",
+      "name": "Bombies Lavender Private",
+      "sha256": "75576f132d8169e2543a18656871535781deaa5d9837489f0561350d595b7689",
+      "size": 20479,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_bombies_lavender_private.png"
+    },
+    {
+      "id": "hearts_dylan_mashup_v22",
+      "category": "hearts",
+      "name": "DYLAN Mashup v22",
+      "sha256": "8e55467804e2b94c1b9c00fb0b37d06bd54cc4e472601dfcc766cd20d91d428a",
+      "size": 16043,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_dylan_mashup_v22.png"
+    },
+    {
+      "id": "hearts_16x16_legacy_edit",
+      "category": "hearts",
+      "name": "16x16 LEGACY EDIT",
+      "sha256": "1fbc29e95e23b23edf8e5980b0c7d27fc2887d54b7572bd4b367f2dcacc506bb",
+      "size": 16476,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_16x16_legacy_edit.png"
+    },
+    {
+      "id": "hearts_amaranth_32x",
+      "category": "hearts",
+      "name": "Amaranth 32x",
+      "sha256": "3ecad4f1e926fdffe3d90875e5bf5a27ba6034829047567ffc93158d57f57daa",
+      "size": 22510,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_amaranth_32x.png"
+    },
+    {
+      "id": "hearts_50_packviideodrop",
+      "category": "hearts",
+      "name": "50+PackViideoDrop",
+      "sha256": "eceb18633d5cda7e35e2cdaf563ec3836ff69faa793a342077934b8f3e436a8a",
+      "size": 19406,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_50_packviideodrop.png"
+    },
+    {
+      "id": "hearts_5lquelly_default_edit",
+      "category": "hearts",
+      "name": "5lQuelly default edit",
+      "sha256": "a6b010cb404b4ffe30410a9cfc04b5fcbda248c2104bea96a96b5ee76a62ac87",
+      "size": 16529,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_5lquelly_default_edit.png"
+    },
+    {
+      "id": "hearts_aquaplus",
+      "category": "hearts",
+      "name": "AquaPlus",
+      "sha256": "09f08c54fa98f2488a3cecab29d1bcd6fe0bd765049b2276854aff177f267c99",
+      "size": 29507,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_aquaplus.png"
+    },
+    {
+      "id": "hearts_crey_private",
+      "category": "hearts",
+      "name": "Crey private",
+      "sha256": "3071ffb88af4e2451140a07a00973141d539d3b68ec7e96b98d3c4e9d2b9ade5",
+      "size": 18065,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_crey_private.png"
+    },
+    {
+      "id": "hearts_daquavious_v2",
+      "category": "hearts",
+      "name": "Daquavious V2",
+      "sha256": "403c957a2ba8cd8ba7cdbc797ed3627e25d8517b0527ad045f49675b2b62f8e2",
+      "size": 12318,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_daquavious_v2.png"
+    },
+    {
+      "id": "hearts_daquavious",
+      "category": "hearts",
+      "name": "Daquavious",
+      "sha256": "4e9ed7cb5ea2d551bb264f3d229ce0b8985ee00df2d1afc59e9171a50a0175d3",
+      "size": 16837,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_daquavious.png"
+    },
+    {
+      "id": "hearts_digssimplepack",
+      "category": "hearts",
+      "name": "DigsSimplePack",
+      "sha256": "ccf9bb44a4e03c7ad62767e90cec77b7a075d5caa974259a268f004b58b600a1",
+      "size": 18947,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_digssimplepack.png"
+    },
+    {
+      "id": "hearts_doge_private_v2",
+      "category": "hearts",
+      "name": "Doge Private V2",
+      "sha256": "e27cf272c8a7558e1a207f592d501d7825f5861132ff36ad2ab8adcc01b29873",
+      "size": 20005,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_doge_private_v2.png"
+    },
+    {
+      "id": "hearts_faithful_32x_overlay_with_no_3d_crystal",
+      "category": "hearts",
+      "name": "Faithful 32x Overlay with no 3D crystal",
+      "sha256": "2c72a6f6ee4187b1a2139513bb217cfa97c9c0194b9aecf794fe4fef5f69f62f",
+      "size": 139319,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_faithful_32x_overlay_with_no_3d_crystal.png"
+    },
+    {
+      "id": "hearts_hyp3r_v2",
+      "category": "hearts",
+      "name": "Hyp3r V2",
+      "sha256": "d0527c9dd26bdfc4b6f08ef48d28c32fa3d8cbf6176a207ede132e18e5b1171c",
+      "size": 18436,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_hyp3r_v2.png"
+    },
+    {
+      "id": "hearts_ilyvoo_private",
+      "category": "hearts",
+      "name": "IlyVoo Private",
+      "sha256": "c8893acaf855ecb0639038f87bd1f76a2b0b65e3dfd1fd8b025ff202957c1155",
+      "size": 15071,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_ilyvoo_private.png"
+    },
+    {
+      "id": "hearts_jackify_private",
+      "category": "hearts",
+      "name": "Jackify Private",
+      "sha256": "1eed42df5af5ced97dd2d925103dd967bf9d871deacf5ce30a310fe11557c33f",
+      "size": 19558,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_jackify_private.png"
+    },
+    {
+      "id": "hearts_lavander",
+      "category": "hearts",
+      "name": "Lavander",
+      "sha256": "b3d4be935ee3ca2af70391e6260153fad996413583921383e444baad4fdedfc1",
+      "size": 4663,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_lavander.png"
+    },
+    {
+      "id": "hearts_mai_hotbar_overlay_ex",
+      "category": "hearts",
+      "name": "Mai Hotbar Overlay EX",
+      "sha256": "3eba781699d7986ea7b6a3a29f11f06f66fc044d80ceed180aa2f7a89596aebf",
+      "size": 23210,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_mai_hotbar_overlay_ex.png"
+    },
+    {
+      "id": "hearts_new_biggest_packs",
+      "category": "hearts",
+      "name": "New Biggest Packs",
+      "sha256": "3b472136ae4f4f6616873f6f9879fac9213d01e253e45a14b7647d67adf9f127",
+      "size": 20369,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_new_biggest_packs.png"
+    },
+    {
+      "id": "hearts_new_private",
+      "category": "hearts",
+      "name": "New Private",
+      "sha256": "d0f18d88598316e58e38f0409a903856619b3c66f66a757fdadd7d6587680412",
+      "size": 20357,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_new_private.png"
+    },
+    {
+      "id": "hearts_purpite_private",
+      "category": "hearts",
+      "name": "Purpite Private",
+      "sha256": "6a2bb85bbd8ebf8f85d102803be9f4eb4ebc1ae16db5cd43c59c4f0f3685b5c4",
+      "size": 20431,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_purpite_private.png"
+    },
+    {
+      "id": "hearts_purpslight",
+      "category": "hearts",
+      "name": "PurpsLight",
+      "sha256": "ab0e7c9147252e24f15bc26a2943a3d5bc60699522ee9aee79a4a971a8b98af2",
+      "size": 3447,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_purpslight.png"
+    },
+    {
+      "id": "hearts_rwust_pack",
+      "category": "hearts",
+      "name": "Rwust pack",
+      "sha256": "7f5aa1bcac04d59e28293138c6be4b3da2a833226f22338e747d4282ff28bb34",
+      "size": 16512,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_rwust_pack.png"
+    },
+    {
+      "id": "hearts_sixuii_tweaks",
+      "category": "hearts",
+      "name": "Sixuii Tweaks",
+      "sha256": "31f79c0ad0c7b48810abcf25114edea60a5cbccb859f7b8142b12731cace0434",
+      "size": 15219,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_sixuii_tweaks.png"
+    },
+    {
+      "id": "hearts_taurt",
+      "category": "hearts",
+      "name": "Taurt",
+      "sha256": "8f189dad0380fc73d295214a9b08cf67108804b6a68ce3595b2e25c24f465cc5",
+      "size": 5822,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_taurt.png"
+    },
+    {
+      "id": "hearts_vanilla_enhanced",
+      "category": "hearts",
+      "name": "Vanilla Enhanced",
+      "sha256": "2b071a629a9f8ad559d4fc75667551020c19229298892a76d49648040b547e87",
+      "size": 22228,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_vanilla_enhanced.png"
+    },
+    {
+      "id": "hearts_vanilla_essence",
+      "category": "hearts",
+      "name": "Vanilla Essence",
+      "sha256": "ab9dd86fc6f01f157f3cc870c5bbcef7eaf15bfd0630b8e58393eb1dc97e7dec",
+      "size": 19244,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_vanilla_essence.png"
+    },
+    {
+      "id": "hearts_you_s33_pink_packs_inside",
+      "category": "hearts",
+      "name": "YOU S33 PINK packs inside",
+      "sha256": "b6910971ff08f1e70b38b8de376f42433b44704597c32aa740a235329259ec93",
+      "size": 2965,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_you_s33_pink_packs_inside.png"
+    },
+    {
+      "id": "hearts_bthe6legend327_16x_6revamp",
+      "category": "hearts",
+      "name": "bThe6Legend327 16x 6REVAMP",
+      "sha256": "ee24fc4ea1eeae5b2641251e6b4cdc3ef486274e59f5ed941a26d440a4d8d780",
+      "size": 99661,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_bthe6legend327_16x_6revamp.png"
+    },
+    {
+      "id": "hearts_bauloo_privat",
+      "category": "hearts",
+      "name": "bauloo privat",
+      "sha256": "51ab9b93af1e21783dc4be54cb4eff2a23145d80b44e10e393f26853fe99dc70",
+      "size": 20049,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_bauloo_privat.png"
+    },
+    {
+      "id": "hearts_colden_e100",
+      "category": "hearts",
+      "name": "colden-e100",
+      "sha256": "08a8f7b5005fb7735430a0766d1ca32c309c8daa3e2fbb6dd89b996e14185027",
+      "size": 16552,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_colden_e100.png"
+    },
+    {
+      "id": "hearts_helios_private_cupcakebox",
+      "category": "hearts",
+      "name": "helios private cupcakebox",
+      "sha256": "9e6756957813ae18842299ef204b3cd87e854634f8995d29a7b4fd7152f1b8e2",
+      "size": 4420,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_helios_private_cupcakebox.png"
+    },
+    {
+      "id": "hearts_kingroxxy_s_pink_dlvaunta_recolour",
+      "category": "hearts",
+      "name": "kingroxxy's pink dlvaunta recolour",
+      "sha256": "c985ba1889b4dedbe01e5cd6f22205a2c3c7f24c6cd47e69c3171b2733d105d6",
+      "size": 3486,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_kingroxxy_s_pink_dlvaunta_recolour.png"
+    },
+    {
+      "id": "hearts_orchard_x_syn_overlay",
+      "category": "hearts",
+      "name": "orchard x syn overlay",
+      "sha256": "9a577c3030e86fd48861d4aac38bc75948d3e898f3ea8e6e998473426c3d8daa",
+      "size": 16014,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_orchard_x_syn_overlay.png"
+    },
+    {
+      "id": "hearts_pink_bombies_priavte",
+      "category": "hearts",
+      "name": "pink bombies PRIAVTE",
+      "sha256": "3f48df8e8d12ab7f0fad35a0f954698202ab28a2500abb78a30fdeda484d422a",
+      "size": 20689,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_pink_bombies_priavte.png"
+    },
+    {
+      "id": "hearts_purp_edit",
+      "category": "hearts",
+      "name": "purp edit",
+      "sha256": "0572db1505c8048b0a0d0ca73e4abeaa7876e4dc90badc0ab906f09b47918c24",
+      "size": 1518,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_purp_edit.png"
+    },
+    {
+      "id": "hearts_taurt_blue",
+      "category": "hearts",
+      "name": "taurt blue",
+      "sha256": "98a0ae11ee860f44f5365f95f198e13628ca896982e4156ebb0ce7d3dc00a5e4",
+      "size": 16015,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_taurt_blue.png"
+    },
+    {
+      "id": "hearts_tostraightainttuff",
+      "category": "hearts",
+      "name": "tostraightainttuff",
+      "sha256": "21dcd5ee7834eb9cc4d0eac787671cf62e0edda777937e830bb8c18e7a10ec3e",
+      "size": 17316,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_tostraightainttuff.png"
+    },
+    {
+      "id": "hearts_lavendercat",
+      "category": "hearts",
+      "name": "lavendercat",
+      "sha256": "0b0fb12c3862d552866bf6e2b93c68807c33a4a89536d0fd8974cdef3a67a303",
+      "size": 17492,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_lavendercat.png"
+    },
+    {
+      "id": "hearts_navik_silver_private",
+      "category": "hearts",
+      "name": "navik silver private",
+      "sha256": "c105f0818e725ce7579f11ff1fcd9d4e806afc35be142f42041d0943824f8471",
+      "size": 16517,
+      "added": "2026-11-30",
+      "preview": "previews/hearts_navik_silver_private.png"
+    },
+    {
       "id": "crystal_lennon_priv",
       "category": "crystal",
       "name": "lennon priv",
@@ -5196,5 +5628,27 @@
       }
     }
   ],
-  "adminCategories": []
+  "adminCategories": [
+    {
+      "id": "hearts",
+      "slot": 12,
+      "name": "Hearts",
+      "icon": "minecraft:red_dye",
+      "files": [
+        {
+          "match": "^assets/minecraft/textures/gui/sprites/hud/heart/([a-z0-9_]+\\.png(\\.mcmeta)?)$",
+          "to": "assets/minecraft/textures/gui/sprites/hud/heart/$1"
+        },
+        {
+          "match": "^assets/minecraft/textures/gui/sprites/hud/(food_[a-z0-9_]+\\.png(\\.mcmeta)?)$",
+          "to": "assets/minecraft/textures/gui/sprites/hud/$1"
+        }
+      ],
+      "detect": "textures/gui/sprites/hud/heart/full\\.png$",
+      "preview": {
+        "type": "item",
+        "texture": "assets/minecraft/textures/gui/sprites/hud/heart/full.png"
+      }
+    }
+  ]
 }
