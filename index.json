@@ -102,6 +102,15 @@
       "preview": "previews/glowstone_blck.png"
     },
     {
+      "id": "deepslate_zdigsimpleedit",
+      "category": "deepslate",
+      "name": "zdigsimpleedit",
+      "sha256": "7dc824aa792d093ea6c93e344b7550e0be1d7fb86ae8868b8d167c36831d3c32",
+      "size": 7813,
+      "added": "2026-12-03",
+      "preview": "previews/deepslate_zdigsimpleedit.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
