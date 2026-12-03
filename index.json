@@ -48,6 +48,15 @@
       "preview": "previews/anchor_kesie_block_overlay.png"
     },
     {
+      "id": "anchor_killa_s_lightmode",
+      "category": "anchor",
+      "name": "killa's lightmode",
+      "sha256": "3960f91ba9e7bf49003519defa2c631dc57d4909f01f6d9a7e1e22e8013eee38",
+      "size": 15819,
+      "added": "2026-12-03",
+      "preview": "previews/anchor_killa_s_lightmode.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
