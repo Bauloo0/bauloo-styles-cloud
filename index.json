@@ -3,6 +3,15 @@
   "publishUrl": "https://bauloo-styles-cloud.bauloo-styles-cloud-worker.workers.dev",
   "styles": [
     {
+      "id": "crystal_galaxy",
+      "category": "crystal",
+      "name": "galaxy",
+      "sha256": "80b87b6609e430d5ac6fd18fffe9bdb4dc8a79adcfe8fb1f8d0cc4ff0681eeac",
+      "size": 3259,
+      "added": "2026-12-03",
+      "preview": "previews/crystal_galaxy.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
