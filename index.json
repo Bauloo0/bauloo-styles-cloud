@@ -120,6 +120,15 @@
       "preview": "previews/deepslate_kesie_bulb.png"
     },
     {
+      "id": "crystal_steams_yellow_edit",
+      "category": "crystal",
+      "name": "Steams Yellow Edit",
+      "sha256": "2c7933e17aa4da61439602b7d41989e12fae97b08ce254338530d04680a475d6",
+      "size": 4202,
+      "added": "2026-12-03",
+      "preview": "previews/crystal_steams_yellow_edit.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
