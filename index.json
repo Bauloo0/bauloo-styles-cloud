@@ -75,6 +75,15 @@
       "preview": "previews/obsidian_steams_yellow_edit.png"
     },
     {
+      "id": "obsidian_16x16_legacy_edit",
+      "category": "obsidian",
+      "name": "16x16 LEGACY EDIT",
+      "sha256": "a2f19db1f0573550846bb01ed0834f3ee04cf2c5b4a89a8e8e0db6b0527357b2",
+      "size": 739,
+      "added": "2026-12-03",
+      "preview": "previews/obsidian_16x16_legacy_edit.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
