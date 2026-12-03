@@ -39,6 +39,15 @@
       "preview": "previews/anchor_zdigsimpleedit.png"
     },
     {
+      "id": "anchor_kesie_block_overlay",
+      "category": "anchor",
+      "name": "Kesie block overlay",
+      "sha256": "1e0fa39e2357f43c1b43a0811b972e80debf88e23f1321f58387755bf67d22a1",
+      "size": 24923,
+      "added": "2026-12-03",
+      "preview": "previews/anchor_kesie_block_overlay.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
