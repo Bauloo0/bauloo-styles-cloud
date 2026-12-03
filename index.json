@@ -687,15 +687,6 @@
       "preview": "previews/obsidian_lavander_1_21_11.png"
     },
     {
-      "id": "glowstone_shade_blue",
-      "category": "glowstone",
-      "name": "Shade Blue",
-      "sha256": "0b9ea7d1255d623451f26b036e3f8b995f2b30742712a79aa3facebdac9feec3",
-      "size": 745,
-      "added": "2026-10-31",
-      "preview": "previews/glowstone_shade_blue.png"
-    },
-    {
       "id": "glowstone_kesie_blueberrybutlighter",
       "category": "glowstone",
       "name": "Kesie BlueBerryButLighter",
@@ -793,6 +784,15 @@
       "size": 745,
       "added": "2026-10-31",
       "preview": "previews/glowstone_shade_black.png"
+    },
+    {
+      "id": "glowstone_shade_blue",
+      "category": "glowstone",
+      "name": "Shade Blue",
+      "sha256": "f618ec4f88407572b77e73ce66c8af9b409cfb253fcfd19287c3757b0e4276ac",
+      "size": 745,
+      "added": "2026-10-31",
+      "preview": "previews/glowstone_shade_blue.png"
     },
     {
       "id": "font_blossom",
