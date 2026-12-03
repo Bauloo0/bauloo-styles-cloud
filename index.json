@@ -129,6 +129,15 @@
       "preview": "previews/crystal_steams_yellow_edit.png"
     },
     {
+      "id": "crystal_kyfes",
+      "category": "crystal",
+      "name": "Kyfes",
+      "sha256": "6f88cecf6b104d35ef00dc29ae2282791283db68b7519c33c6f607c1ca267b2a",
+      "size": 5853,
+      "added": "2026-12-03",
+      "preview": "previews/crystal_kyfes.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
