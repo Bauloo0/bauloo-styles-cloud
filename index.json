@@ -66,6 +66,15 @@
       "preview": "previews/obsidian_lavander_by_upwqrd.png"
     },
     {
+      "id": "obsidian_steams_yellow_edit",
+      "category": "obsidian",
+      "name": "Steams Yellow Edit",
+      "sha256": "2ac3d60ac110fd5a2528d32ccf29ebb77227cb5fead285838e2c8ced8bdd8728",
+      "size": 544,
+      "added": "2026-12-03",
+      "preview": "previews/obsidian_steams_yellow_edit.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
