@@ -93,6 +93,15 @@
       "preview": "previews/glowstone_resourcepacks.png"
     },
     {
+      "id": "glowstone_blck",
+      "category": "glowstone",
+      "name": "Blck",
+      "sha256": "60e0a60bd0856f82447020342d835df4a866081f3f902c7f74c7aa44c5c2bda8",
+      "size": 683,
+      "added": "2026-12-03",
+      "preview": "previews/glowstone_blck.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
