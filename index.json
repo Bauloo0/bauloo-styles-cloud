@@ -30,6 +30,15 @@
       "preview": "previews/crystal_orchard_x_syn_overlay.png"
     },
     {
+      "id": "anchor_zdigsimpleedit",
+      "category": "anchor",
+      "name": "zdigsimpleedit",
+      "sha256": "bbee899f5eeaf66e963c5e2a03e3e2ae56e0edc32fb3b1ea1eb07c01ac7b64c1",
+      "size": 3680,
+      "added": "2026-12-03",
+      "preview": "previews/anchor_zdigsimpleedit.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
