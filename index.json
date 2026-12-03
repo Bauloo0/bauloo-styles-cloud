@@ -21,6 +21,15 @@
       "preview": "previews/crystal_candycrystals_remasterd.png"
     },
     {
+      "id": "crystal_orchard_x_syn_overlay",
+      "category": "crystal",
+      "name": "orchard x syn overlay",
+      "sha256": "0781cc9bb7d4a6e7da57f78adef64f97149f037ed3c583b24b8def511333effd",
+      "size": 2741,
+      "added": "2026-12-03",
+      "preview": "previews/crystal_orchard_x_syn_overlay.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
