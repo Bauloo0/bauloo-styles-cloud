@@ -111,6 +111,15 @@
       "preview": "previews/deepslate_zdigsimpleedit.png"
     },
     {
+      "id": "deepslate_kesie_bulb",
+      "category": "deepslate",
+      "name": "Kesie Bulb",
+      "sha256": "d21ff3abffa476ddef351fe947f90895fc0b82729b61f87d310d927b0c1a9964",
+      "size": 15329,
+      "added": "2026-12-03",
+      "preview": "previews/deepslate_kesie_bulb.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
