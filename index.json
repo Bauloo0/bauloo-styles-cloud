@@ -12,6 +12,15 @@
       "preview": "previews/crystal_galaxy.png"
     },
     {
+      "id": "crystal_candycrystals_remasterd",
+      "category": "crystal",
+      "name": "CandyCrystals Remasterd",
+      "sha256": "17eaa3fecdf9da27c81bc59a673416aa25994129180d1671dd357a38f8b66924",
+      "size": 6011,
+      "added": "2026-12-03",
+      "preview": "previews/crystal_candycrystals_remasterd.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
