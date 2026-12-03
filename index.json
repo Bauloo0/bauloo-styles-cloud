@@ -84,6 +84,15 @@
       "preview": "previews/obsidian_16x16_legacy_edit.png"
     },
     {
+      "id": "glowstone_resourcepacks",
+      "category": "glowstone",
+      "name": "resourcepacks",
+      "sha256": "7dfbbe697ff8150cc5e126c8c7cdddddee464427f601eeafbc5c5799ffc2c851",
+      "size": 692,
+      "added": "2026-12-03",
+      "preview": "previews/glowstone_resourcepacks.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
