@@ -138,6 +138,15 @@
       "preview": "previews/crystal_kyfes.png"
     },
     {
+      "id": "crystal_colden_e100",
+      "category": "crystal",
+      "name": "colden-e100",
+      "sha256": "5836be456478d7d74e1509758f37821382eacc0f60fdc4782077ca0fa2edb6d8",
+      "size": 5260,
+      "added": "2026-12-03",
+      "preview": "previews/crystal_colden_e100.png"
+    },
+    {
       "id": "hearts_faith_vanilla_kataxur_edited",
       "category": "hearts",
       "name": "Faith Vanilla kataxur edited",
