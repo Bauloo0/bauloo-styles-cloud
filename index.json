@@ -3,6 +3,686 @@
   "publishUrl": "https://bauloo-styles-cloud.bauloo-styles-cloud-worker.workers.dev",
   "styles": [
     {
+      "id": "crosshair_pixel",
+      "category": "crosshair",
+      "name": "Pixel",
+      "sha256": "a94f9ed5fbcfc12e723ead7912050e51d843f43d537c089554827aad5321b239",
+      "size": 479,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pixel.png"
+    },
+    {
+      "id": "crosshair_dot",
+      "category": "crosshair",
+      "name": "Dot",
+      "sha256": "0ea100828bcc55c5f6227a83af69901464d81402d4e190eb11d79c75e7a6b738",
+      "size": 479,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_dot.png"
+    },
+    {
+      "id": "crosshair_big_dot",
+      "category": "crosshair",
+      "name": "Big Dot",
+      "sha256": "ffaf06b4f8f33a35facbe0f4e2b4f0d6564ab0854c4ab8edac4a6e0b32176a62",
+      "size": 492,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_big_dot.png"
+    },
+    {
+      "id": "crosshair_fat_dot",
+      "category": "crosshair",
+      "name": "Fat Dot",
+      "sha256": "a9d79a047b70a7c7775603eab1c15d5fdff89c13b79879c525be44aec1013ed2",
+      "size": 504,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_fat_dot.png"
+    },
+    {
+      "id": "crosshair_classic",
+      "category": "crosshair",
+      "name": "Classic",
+      "sha256": "fc5dbb50506a6326745eb8c2b3210d95390f7add250b217ae19106226adf24a5",
+      "size": 497,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_classic.png"
+    },
+    {
+      "id": "crosshair_small_plus",
+      "category": "crosshair",
+      "name": "Small Plus",
+      "sha256": "ec95a65ad157281260ef5eb64f37b57276330aa4c099c7461d961989744cf070",
+      "size": 496,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_small_plus.png"
+    },
+    {
+      "id": "crosshair_tiny_plus",
+      "category": "crosshair",
+      "name": "Tiny Plus",
+      "sha256": "d73c24b181450ac4c81c34b89d3a37cd0eaf34d30433b4f7b6656bd320507c47",
+      "size": 497,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_tiny_plus.png"
+    },
+    {
+      "id": "crosshair_bold_plus",
+      "category": "crosshair",
+      "name": "Bold Plus",
+      "sha256": "17637291a7855d83cbfa21a9c9188e16968ef8a29dd07f4f1b4c2e6aff9d3374",
+      "size": 497,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_bold_plus.png"
+    },
+    {
+      "id": "crosshair_gap",
+      "category": "crosshair",
+      "name": "Gap",
+      "sha256": "5aaf7a3b8efd24776c1f1162798021b49ffed4a28389bab5cfebc9e3de9939e6",
+      "size": 500,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_gap.png"
+    },
+    {
+      "id": "crosshair_gap_dot",
+      "category": "crosshair",
+      "name": "Gap Dot",
+      "sha256": "5da32f15954589088671d9e5dcfb8af705c2ea04f126e13103b8494e0a443ec2",
+      "size": 504,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_gap_dot.png"
+    },
+    {
+      "id": "crosshair_wide_gap",
+      "category": "crosshair",
+      "name": "Wide Gap",
+      "sha256": "6fc53c27eb38f620aa07d0540f9be7f7bb6588de7c3fcc9f7ba758209046c235",
+      "size": 502,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_wide_gap.png"
+    },
+    {
+      "id": "crosshair_wide_gap_dot",
+      "category": "crosshair",
+      "name": "Wide Gap Dot",
+      "sha256": "8cc51b7d9dea16e6349664f6908f26a5d6d77fe19538f1f3a811b86c519d449e",
+      "size": 502,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_wide_gap_dot.png"
+    },
+    {
+      "id": "crosshair_far_gap",
+      "category": "crosshair",
+      "name": "Far Gap",
+      "sha256": "2eb9b1f7d2956f19f52ca1bd399fb27e8083ede45fe825dc7fd9c1d43308e074",
+      "size": 501,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_far_gap.png"
+    },
+    {
+      "id": "crosshair_far_gap_dot",
+      "category": "crosshair",
+      "name": "Far Gap Dot",
+      "sha256": "0bcc9e0540a860937281bd123cc2392c1dfa62742e2643ee5d4ed16e84016eb6",
+      "size": 503,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_far_gap_dot.png"
+    },
+    {
+      "id": "crosshair_bold_gap",
+      "category": "crosshair",
+      "name": "Bold Gap",
+      "sha256": "aac67ae215425a601a6725f20240b24ba0ecb9976fe6bc8977afdca490dbb455",
+      "size": 502,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_bold_gap.png"
+    },
+    {
+      "id": "crosshair_bold_gap_dot",
+      "category": "crosshair",
+      "name": "Bold Gap Dot",
+      "sha256": "80e0d439b26e7dddc1bb2a849ee74c94495f7e87be2a89bf007934fea6107704",
+      "size": 504,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_bold_gap_dot.png"
+    },
+    {
+      "id": "crosshair_mini_gap",
+      "category": "crosshair",
+      "name": "Mini Gap",
+      "sha256": "42a9631107782a78f59f392ceac520e9e2c1e46d1d93462e9ab25a0ac977260e",
+      "size": 490,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_mini_gap.png"
+    },
+    {
+      "id": "crosshair_mini_gap_dot",
+      "category": "crosshair",
+      "name": "Mini Gap Dot",
+      "sha256": "c7fb0048f505252a453e4cbf04d38b70b319596bb839b64413ad6f0d58070e35",
+      "size": 492,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_mini_gap_dot.png"
+    },
+    {
+      "id": "crosshair_x",
+      "category": "crosshair",
+      "name": "X",
+      "sha256": "3f4a0f19a9915990fb92ad2bd9f9edc56214cf05b9c81cf63de79fb8033bbefb",
+      "size": 519,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_x.png"
+    },
+    {
+      "id": "crosshair_small_x",
+      "category": "crosshair",
+      "name": "Small X",
+      "sha256": "503b962d4488d0f6932c204ffa175db0964fdf75827e35f59a178bdc38c41264",
+      "size": 497,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_small_x.png"
+    },
+    {
+      "id": "crosshair_x_gap",
+      "category": "crosshair",
+      "name": "X Gap",
+      "sha256": "deb404975e6f803dabb6e4f2d367764da39ab1628e40f30d898997da382f0612",
+      "size": 505,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_x_gap.png"
+    },
+    {
+      "id": "crosshair_x_gap_dot",
+      "category": "crosshair",
+      "name": "X Gap Dot",
+      "sha256": "a4a1a579e83021c56549771fa91526822b7d69354492d0b648f74af0b695ee6e",
+      "size": 508,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_x_gap_dot.png"
+    },
+    {
+      "id": "crosshair_star",
+      "category": "crosshair",
+      "name": "Star",
+      "sha256": "090647d9700f623fcc311fdb780c9be2f582d749b00f3f1cb11136d6222dbcf5",
+      "size": 528,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_star.png"
+    },
+    {
+      "id": "crosshair_spark",
+      "category": "crosshair",
+      "name": "Spark",
+      "sha256": "0c42a34508d3d71d4d7055327467fa6056a886b055ef7766c3e88b09076b9aa7",
+      "size": 507,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_spark.png"
+    },
+    {
+      "id": "crosshair_ring",
+      "category": "crosshair",
+      "name": "Ring",
+      "sha256": "69b938522375674376c35846fa4b08bc451a8bc9aa9be9a8d016b7fe1868acf8",
+      "size": 508,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_ring.png"
+    },
+    {
+      "id": "crosshair_ring_dot",
+      "category": "crosshair",
+      "name": "Ring Dot",
+      "sha256": "753a27622c748f568c04b312b0746f687a611eaed28baefde9054f1d7390665a",
+      "size": 515,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_ring_dot.png"
+    },
+    {
+      "id": "crosshair_circle",
+      "category": "crosshair",
+      "name": "Circle",
+      "sha256": "11bbe4da5122ae392959cff3fa4eee844a95913258cd171247a69ec9a966f4bc",
+      "size": 522,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_circle.png"
+    },
+    {
+      "id": "crosshair_circle_dot",
+      "category": "crosshair",
+      "name": "Circle Dot",
+      "sha256": "e62fd677b3f07b86cb052f47fb9807f5c1b605d32d2ea3bfd2da7da2f3c2acce",
+      "size": 526,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_circle_dot.png"
+    },
+    {
+      "id": "crosshair_big_circle",
+      "category": "crosshair",
+      "name": "Big Circle",
+      "sha256": "4536822265cbb0505de6c2d48dc9497047e8e63d8f22ffef8ca82604a340cfd7",
+      "size": 535,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_big_circle.png"
+    },
+    {
+      "id": "crosshair_big_circle_dot",
+      "category": "crosshair",
+      "name": "Big Circle Dot",
+      "sha256": "402f9420674777cf27c1dcd9d4a4f219cd99b33df88a1f5b227ac94d891e33a8",
+      "size": 538,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_big_circle_dot.png"
+    },
+    {
+      "id": "crosshair_dashed_ring",
+      "category": "crosshair",
+      "name": "Dashed Ring",
+      "sha256": "86cc500f8a848c41dbd9588f9c0139a6f64c9ef5069a04fb21d3310350ce8255",
+      "size": 528,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_dashed_ring.png"
+    },
+    {
+      "id": "crosshair_sniper",
+      "category": "crosshair",
+      "name": "Sniper",
+      "sha256": "746122a81d206fbb1735f6c420a33cdc3fd02bc5dd15ed3412028bbb695e2621",
+      "size": 558,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_sniper.png"
+    },
+    {
+      "id": "crosshair_scope",
+      "category": "crosshair",
+      "name": "Scope",
+      "sha256": "c96210be5e66d6103f766cc27adef359b950c80ebdbc4d1f9e03724c4fb41304",
+      "size": 548,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_scope.png"
+    },
+    {
+      "id": "crosshair_target",
+      "category": "crosshair",
+      "name": "Target",
+      "sha256": "333b4c3e04f5cec2040893794d5a4c8d4b3c59987b994a1083607ddf8eb0f581",
+      "size": 554,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_target.png"
+    },
+    {
+      "id": "crosshair_bullseye",
+      "category": "crosshair",
+      "name": "Bullseye",
+      "sha256": "00efa43d21fe95af4be149194d39ce1de3bc2de51ce6c33131b3d91a729d38ce",
+      "size": 524,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_bullseye.png"
+    },
+    {
+      "id": "crosshair_box",
+      "category": "crosshair",
+      "name": "Box",
+      "sha256": "ddc510a02da2b9eaf04d3ac4e3e66c85fe3c41c13e7a7af71404d8683980581d",
+      "size": 502,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_box.png"
+    },
+    {
+      "id": "crosshair_box_dot",
+      "category": "crosshair",
+      "name": "Box Dot",
+      "sha256": "63945400e195a2d5a04286d8f1c9d060950d49fac3783201ae8fc620a452c3a5",
+      "size": 509,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_box_dot.png"
+    },
+    {
+      "id": "crosshair_big_box",
+      "category": "crosshair",
+      "name": "Big Box",
+      "sha256": "e30e1c4af7296565ab3c74d1deacc7b85c2d5bc97189b3e5d6300cad9cc584ba",
+      "size": 512,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_big_box.png"
+    },
+    {
+      "id": "crosshair_corners",
+      "category": "crosshair",
+      "name": "Corners",
+      "sha256": "435acf421d5943945e051c515a39bdf8413e3bd1db64759047a4ff95b7672203",
+      "size": 508,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_corners.png"
+    },
+    {
+      "id": "crosshair_corners_dot",
+      "category": "crosshair",
+      "name": "Corners Dot",
+      "sha256": "49f7015bec6ac4688fe77b963a4b02cebeccee4c411061d0528ee87ddb3a3d9c",
+      "size": 512,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_corners_dot.png"
+    },
+    {
+      "id": "crosshair_tight_corners",
+      "category": "crosshair",
+      "name": "Tight Corners",
+      "sha256": "4ba080f2174ae002046e6ad3064f8e9aaf649c5383f41c91505f08883702d43f",
+      "size": 492,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_tight_corners.png"
+    },
+    {
+      "id": "crosshair_diamond",
+      "category": "crosshair",
+      "name": "Diamond",
+      "sha256": "025709b65ab037706c4e833af9b5e872a9a9e1968928b7cda853f8c785f9042a",
+      "size": 503,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_diamond.png"
+    },
+    {
+      "id": "crosshair_diamond_dot",
+      "category": "crosshair",
+      "name": "Diamond Dot",
+      "sha256": "254587cb9fc65815ea0a72cb3c9a514e24dbaef979112a895ed8d925a264fce7",
+      "size": 513,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_diamond_dot.png"
+    },
+    {
+      "id": "crosshair_brackets",
+      "category": "crosshair",
+      "name": "Brackets",
+      "sha256": "59983af4737d97190c1d256865d6b2cbb757d36c43e3b395bfc8a1dd1a9210d4",
+      "size": 504,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_brackets.png"
+    },
+    {
+      "id": "crosshair_wide_brackets",
+      "category": "crosshair",
+      "name": "Wide Brackets",
+      "sha256": "ad4e7cc4498528bf63eabe0fff3699948213bf8898b43298423f90ee86cd2d16",
+      "size": 514,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_wide_brackets.png"
+    },
+    {
+      "id": "crosshair_t",
+      "category": "crosshair",
+      "name": "T",
+      "sha256": "e6b6d7eb5e5977a4d2ec3ada532e7d9054fcb98e42ee23d50ddf3eac64b7f9fb",
+      "size": 502,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_t.png"
+    },
+    {
+      "id": "crosshair_t_dot",
+      "category": "crosshair",
+      "name": "T Dot",
+      "sha256": "fbd9a3aa604bb86e7fcdb49d1e3b6d2508d3c9deeaeb01121d7fe8ff776176ad",
+      "size": 503,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_t_dot.png"
+    },
+    {
+      "id": "crosshair_chevron",
+      "category": "crosshair",
+      "name": "Chevron",
+      "sha256": "ce71c7afbe5991d0b9810dfa3d0a6005c11d3b90357e8c96311094e6a0410ad1",
+      "size": 496,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_chevron.png"
+    },
+    {
+      "id": "crosshair_arrow_up",
+      "category": "crosshair",
+      "name": "Arrow Up",
+      "sha256": "80ccf83bb0d87cb64ba20cd3bdd22337a579eae6977d91689cafcfb4daea5a75",
+      "size": 496,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_arrow_up.png"
+    },
+    {
+      "id": "crosshair_double_chevron",
+      "category": "crosshair",
+      "name": "Double Chevron",
+      "sha256": "39aff8c10f6455d480258886780fd8d4cd7237e5629026c6f98f1341ed47ae8f",
+      "size": 493,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_double_chevron.png"
+    },
+    {
+      "id": "crosshair_triangle",
+      "category": "crosshair",
+      "name": "Triangle",
+      "sha256": "df3f0ac068d268984ff6a205d5b387ed6094b8345bdad0a0273acf9e30347265",
+      "size": 504,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_triangle.png"
+    },
+    {
+      "id": "crosshair_circle_plus",
+      "category": "crosshair",
+      "name": "Circle Plus",
+      "sha256": "4ca3ece7c08cf9006afc2bbf7a13255c02c0bed20e73da15a96c38eb1ab859ad",
+      "size": 529,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_circle_plus.png"
+    },
+    {
+      "id": "crosshair_cross_ring",
+      "category": "crosshair",
+      "name": "Cross Ring",
+      "sha256": "256d79b3bde4463f184f5dc731032b3a83d9e8e5851359ab8d8d2e39b81f3423",
+      "size": 530,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_cross_ring.png"
+    },
+    {
+      "id": "crosshair_heart",
+      "category": "crosshair",
+      "name": "Heart",
+      "sha256": "313cdf30f9c1a01dfc6dcb1f28abb5ef33e2c8957f9b667afcb5445a73996855",
+      "size": 509,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_heart.png"
+    },
+    {
+      "id": "crosshair_small_heart",
+      "category": "crosshair",
+      "name": "Small Heart",
+      "sha256": "1905f2bbf89fb0792894f93f992d63b3fce8046dd57721e20b78f460ff184cc6",
+      "size": 501,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_small_heart.png"
+    },
+    {
+      "id": "crosshair_smile",
+      "category": "crosshair",
+      "name": "Smile",
+      "sha256": "d2c37728cc987d73a5f56bfd50145f5839d5ee247e003ff936329a8281562187",
+      "size": 492,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_smile.png"
+    },
+    {
+      "id": "crosshair_skull",
+      "category": "crosshair",
+      "name": "Skull",
+      "sha256": "67b98ecf667682350d647edf77efd00c9582e14aea85a539d0f28422fd35712f",
+      "size": 510,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_skull.png"
+    },
+    {
+      "id": "crosshair_sword",
+      "category": "crosshair",
+      "name": "Sword",
+      "sha256": "af778db66946c7c0986a019968013250c241328d375e0253e3c2af3cd1753b4d",
+      "size": 487,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_sword.png"
+    },
+    {
+      "id": "crosshair_bolt",
+      "category": "crosshair",
+      "name": "Bolt",
+      "sha256": "2e129f61b89f1093b3a9802f57cffa03bd38d67c95dc1433874b510fc4a1dc39",
+      "size": 486,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_bolt.png"
+    },
+    {
+      "id": "crosshair_flower",
+      "category": "crosshair",
+      "name": "Flower",
+      "sha256": "6bd669b41466fdbb91ef6a47b48a65ad4e789c6b63cd36718173210320455452",
+      "size": 492,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_flower.png"
+    },
+    {
+      "id": "crosshair_snowflake",
+      "category": "crosshair",
+      "name": "Snowflake",
+      "sha256": "919a4dee77aaba87e8d8d0f9cf16e93c26bcbca5551f4524e49c8f1bc20e13f3",
+      "size": 507,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_snowflake.png"
+    },
+    {
+      "id": "crosshair_moon",
+      "category": "crosshair",
+      "name": "Moon",
+      "sha256": "adbde886285a1e42a4b9a77484b1d089e955dc0e5fd86d233f8928ed9e291ad6",
+      "size": 503,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_moon.png"
+    },
+    {
+      "id": "crosshair_crown",
+      "category": "crosshair",
+      "name": "Crown",
+      "sha256": "0a300e2a6b04bc58caf31a37032d8cd96f8eee4060c0d8f9f10b71683badc057",
+      "size": 487,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_crown.png"
+    },
+    {
+      "id": "crosshair_line",
+      "category": "crosshair",
+      "name": "Line",
+      "sha256": "32e033212d03d2a9455e005cc2b3a7b203456c4a37a42f54ff182df2448c3d2a",
+      "size": 489,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_line.png"
+    },
+    {
+      "id": "crosshair_line_dot",
+      "category": "crosshair",
+      "name": "Line Dot",
+      "sha256": "9bcc81aa728543376ebf4d93ae903ef4d5a19ae6b569ed47dd0dd1e96d9034b5",
+      "size": 492,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_line_dot.png"
+    },
+    {
+      "id": "crosshair_bars",
+      "category": "crosshair",
+      "name": "Bars",
+      "sha256": "c02fc87c4da54b18a9b3e4a13ed40c660d8f8f19c0b1dc8122e4c3a509fe3a43",
+      "size": 485,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_bars.png"
+    },
+    {
+      "id": "crosshair_dots_ring",
+      "category": "crosshair",
+      "name": "Dots Ring",
+      "sha256": "051963db47e0d020e01959ba3af6f68829972f0654d6ca132cac9148c59f6488",
+      "size": 487,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_dots_ring.png"
+    },
+    {
+      "id": "crosshair_four_dots",
+      "category": "crosshair",
+      "name": "Four Dots",
+      "sha256": "7d28afff73751df45b2e385bd8afeb6d60befa9759a14ba5299824557f11fa73",
+      "size": 482,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_four_dots.png"
+    },
+    {
       "id": "crystal_galaxy",
       "category": "crystal",
       "name": "galaxy",
@@ -5792,6 +6472,23 @@
       "preview": {
         "type": "item",
         "texture": "assets/minecraft/textures/gui/sprites/hud/heart/full.png"
+      }
+    },
+    {
+      "id": "crosshair",
+      "slot": 13,
+      "name": "Crosshair",
+      "icon": "minecraft:spyglass",
+      "files": [
+        {
+          "match": "^assets/minecraft/textures/gui/sprites/hud/(crosshair\\.png(\\.mcmeta)?)$",
+          "to": "assets/minecraft/textures/gui/sprites/hud/$1"
+        }
+      ],
+      "detect": "textures/gui/sprites/hud/crosshair\\.png$",
+      "preview": {
+        "type": "item",
+        "texture": "assets/minecraft/textures/gui/sprites/hud/crosshair.png"
       }
     }
   ]
