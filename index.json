@@ -683,6 +683,226 @@
       "preview": "previews/crosshair_four_dots.png"
     },
     {
+      "id": "crosshair_pack_faith_vanilla_kataxur_edited",
+      "category": "crosshair",
+      "name": "Faith Vanilla kataxur edited",
+      "sha256": "16076a9d11fde1e8cdb6d91f264a06435dfb26e523f36ad1b1a86b182c231efc",
+      "size": 494,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_faith_vanilla_kataxur_edited.png"
+    },
+    {
+      "id": "crosshair_pack_dlvaunta_default_mashup_ii",
+      "category": "crosshair",
+      "name": "dlvaunta default mashup II",
+      "sha256": "253e75446b544757e962ccfc69e22e803ae19dcfcc89d5df7817cbdf21e61d22",
+      "size": 526,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_dlvaunta_default_mashup_ii.png"
+    },
+    {
+      "id": "crosshair_pack_blossom",
+      "category": "crosshair",
+      "name": "Blossom",
+      "sha256": "1e339e11e477d4288f045bc5932fddecec34b0eb6d9cfd14d66f0d97b8bb91e0",
+      "size": 501,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_blossom.png"
+    },
+    {
+      "id": "crosshair_pack_dragneel",
+      "category": "crosshair",
+      "name": "Dragneel",
+      "sha256": "ee4d1a6fe2ed1afe7f0366249371946448921b88b9685867fdce379cf935b79d",
+      "size": 497,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_dragneel.png"
+    },
+    {
+      "id": "crosshair_pack_sunset_priv",
+      "category": "crosshair",
+      "name": "Sunset Priv",
+      "sha256": "598ce45ef154d66c7bd610a71d723b38cf04ff58b902ab55b94498115c9e06d3",
+      "size": 530,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_sunset_priv.png"
+    },
+    {
+      "id": "crosshair_pack_vanilla_edit_16x",
+      "category": "crosshair",
+      "name": "Vanilla Edit 16x",
+      "sha256": "e03ff026233d6b12acc16d4c17b520be32ae7d3d4b10f3832eb07101a2b77409",
+      "size": 503,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_vanilla_edit_16x.png"
+    },
+    {
+      "id": "crosshair_pack_dylan_mashup_v22",
+      "category": "crosshair",
+      "name": "DYLAN Mashup v22",
+      "sha256": "0a9f1c11735e66041ea56bcdbc991cde256e7dc9cfa7c52adb52b01aa1cfb974",
+      "size": 506,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_dylan_mashup_v22.png"
+    },
+    {
+      "id": "crosshair_pack_amaranth_32x",
+      "category": "crosshair",
+      "name": "Amaranth 32x",
+      "sha256": "23b03e5b00ad8df35d1687462a531c1040c27c5611ab4e1a99a591e248934b41",
+      "size": 569,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_amaranth_32x.png"
+    },
+    {
+      "id": "crosshair_pack_clear_vision_grey",
+      "category": "crosshair",
+      "name": "Clear Vision Grey",
+      "sha256": "41384075fb49b0e669786f7d00a3f6667c15027104f5d757ba5013d27e09cde1",
+      "size": 490,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_clear_vision_grey.png"
+    },
+    {
+      "id": "crosshair_pack_colden_e100",
+      "category": "crosshair",
+      "name": "colden-e100",
+      "sha256": "2a049c01c25f652aa9c8b10aebe488a26fd0680f1786fad4869ea45ad27121af",
+      "size": 625,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_colden_e100.png"
+    },
+    {
+      "id": "crosshair_pack_digssimplepack",
+      "category": "crosshair",
+      "name": "DigsSimplePack",
+      "sha256": "8bf9d912effdbf177a0134be1e8b89e14107b7fa9b22538d9e5071db55c4b427",
+      "size": 494,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_digssimplepack.png"
+    },
+    {
+      "id": "crosshair_pack_doge_private_v2",
+      "category": "crosshair",
+      "name": "Doge Private V2",
+      "sha256": "febc76f8d113e50e8592cfa49ec9f1196c1ac3034d5a1a36563fcf4bd4260435",
+      "size": 678,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_doge_private_v2.png"
+    },
+    {
+      "id": "crosshair_pack_emily_edit",
+      "category": "crosshair",
+      "name": "Emily edit",
+      "sha256": "a7ee4a0c7d13bb0e45a5a326db8b0f64228502206768e561737434c7d9aa027d",
+      "size": 515,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_emily_edit.png"
+    },
+    {
+      "id": "crosshair_pack_helios_private_cupcakebox",
+      "category": "crosshair",
+      "name": "helios private cupcakebox",
+      "sha256": "1208da9353b213fd8a2f677c17dba2d2d7921254c21b258b67af875f28a0f2f5",
+      "size": 521,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_helios_private_cupcakebox.png"
+    },
+    {
+      "id": "crosshair_pack_hyp3r_v2",
+      "category": "crosshair",
+      "name": "Hyp3r V2",
+      "sha256": "3d51565ee04128176e651cbaabf10070ced68f89603ab2a83a45d6d1553d449e",
+      "size": 510,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_hyp3r_v2.png"
+    },
+    {
+      "id": "crosshair_pack_kesie_bulb",
+      "category": "crosshair",
+      "name": "Kesie Bulb",
+      "sha256": "650db994b51f38302223d863465521282d9184b68b7b2f88dff2d73e44633c32",
+      "size": 539,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_kesie_bulb.png"
+    },
+    {
+      "id": "crosshair_pack_kesie_optimal_red",
+      "category": "crosshair",
+      "name": "Kesie Optimal [Red]",
+      "sha256": "981c80950e70f714b0df587649f78719fb43a7af985f2b3e4f4fc0c9d18b3490",
+      "size": 542,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_kesie_optimal_red.png"
+    },
+    {
+      "id": "crosshair_pack_lavander",
+      "category": "crosshair",
+      "name": "Lavander",
+      "sha256": "a94f9ed5fbcfc12e723ead7912050e51d843f43d537c089554827aad5321b239",
+      "size": 479,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_lavander.png"
+    },
+    {
+      "id": "crosshair_pack_memetheif_private",
+      "category": "crosshair",
+      "name": "MemeTheif private",
+      "sha256": "35b3cf9b6805052c9401094458ae661dc408b678f31d6a76dc2d8e2573398a5b",
+      "size": 529,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_memetheif_private.png"
+    },
+    {
+      "id": "crosshair_pack_orchard_x_syn_overlay",
+      "category": "crosshair",
+      "name": "orchard x syn overlay",
+      "sha256": "47a5059533699604195c8bdc644ac8efeba7362a1d21fd4ac5e32231dfa1b119",
+      "size": 543,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_orchard_x_syn_overlay.png"
+    },
+    {
+      "id": "crosshair_pack_theos_pack_but_better",
+      "category": "crosshair",
+      "name": "theos pack but better",
+      "sha256": "19e5d72964d2ea503407735cb8a13276aaed50f1e7bbbfa4ea099f12a044d4b9",
+      "size": 556,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_theos_pack_but_better.png"
+    },
+    {
+      "id": "crosshair_pack_idosidsjio1418248sds",
+      "category": "crosshair",
+      "name": "IdosIDsjIO1418248sds",
+      "sha256": "bc539f99436ebde235a8a423eba2b258e0152a0d4b0d8b84b5f3d02da7997754",
+      "size": 550,
+      "added": "2026-12-11",
+      "by": "bauloo",
+      "preview": "previews/crosshair_pack_idosidsjio1418248sds.png"
+    },
+    {
       "id": "crystal_galaxy",
       "category": "crystal",
       "name": "galaxy",
