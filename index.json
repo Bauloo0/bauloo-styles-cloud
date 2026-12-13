@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "publishUrl": "https://bauloo-styles-cloud.bauloo-styles-cloud-worker.workers.dev",
+  "publishUrl": "https://baulooprac.xyz/api",
   "styles": [
     {
       "id": "crosshair_pack_faith_vanilla_kataxur_edited",
@@ -6670,9 +6670,7 @@
           0.25
         ]
       }
-    }
-  ],
-  "adminCategories": [
+    },
     {
       "id": "hearts",
       "slot": 12,
@@ -6711,5 +6709,6 @@
         "texture": "assets/minecraft/textures/gui/sprites/hud/crosshair.png"
       }
     }
-  ]
+  ],
+  "adminCategories": []
 }

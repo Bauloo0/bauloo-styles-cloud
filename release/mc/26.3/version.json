@@ -1,6 +1,32 @@
 {
-  "version": "1.6.3+mc26.3",
+  "version": "1.7.0+mc26.3",
   "url": "https://raw.githubusercontent.com/Bauloo0/bauloo-styles-cloud/main/release/mc/26.3/bauloo-styles.jar",
-  "sha256": "410424f37cd5124a0ac4ddbc469eb4f3a7d3eec0a108f7b9a7804eb0dedd9bbc",
-  "size": 7043491
+  "sha256": "1f4b6e559e7b713edef3e64437e71bb60c0a9cad0490fb10a64027cd7a9d45f0",
+  "size": 8946205,
+  "notes": [
+    [
+      "NEW",
+      "\u00a76\u00a7lFREE VIP FOR EVERYONE - 14 DAYS"
+    ],
+    [
+      "NEW",
+      "17 animated capes: Last Ronin, Moon Wolf and more"
+    ],
+    [
+      "NEW",
+      "10 heads, 8 auras and 6 back items in 3D, all free"
+    ],
+    [
+      "NEW",
+      "8 kill effects and 7 sky effects"
+    ],
+    [
+      "NEW",
+      "Crosshair and Hearts collections, Quick Wheel"
+    ],
+    [
+      "FIX",
+      "Sky effects cost far less FPS"
+    ]
+  ]
 }
