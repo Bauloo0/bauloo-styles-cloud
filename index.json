@@ -12,6 +12,15 @@
       "preview": "previews/anchor_usecw_light_purple_1.png"
     },
     {
+      "id": "cobweb_usecw_light_purple_1",
+      "category": "cobweb",
+      "name": "UseCW Light Purple 1",
+      "sha256": "69d76aebf2bb6aabe76a7338734b4acf39831e00513792d4b24071459c763bea",
+      "size": 1017,
+      "added": "2026-12-18",
+      "preview": "previews/cobweb_usecw_light_purple_1.png"
+    },
+    {
       "id": "crosshair_pack_faith_vanilla_kataxur_edited",
       "category": "crosshair",
       "name": "Faith Vanilla kataxur edited",
