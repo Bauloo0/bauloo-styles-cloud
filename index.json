@@ -3,6 +3,15 @@
   "publishUrl": "https://baulooprac.xyz/api",
   "styles": [
     {
+      "id": "anchor_usecw_light_purple_1",
+      "category": "anchor",
+      "name": "UseCW Light Purple 1",
+      "sha256": "76d71e0cdb3a02286be47b38b7bdf9571487af556bf58078afcea882cb977e13",
+      "size": 9000,
+      "added": "2026-12-18",
+      "preview": "previews/anchor_usecw_light_purple_1.png"
+    },
+    {
       "id": "crosshair_pack_faith_vanilla_kataxur_edited",
       "category": "crosshair",
       "name": "Faith Vanilla kataxur edited",
